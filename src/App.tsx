@@ -1,3 +1,4 @@
+import Pet from './components/Pet'
 import './App.css'
 
 function App() {
@@ -13,7 +14,7 @@ function App() {
           <h2>Meu companheiro</h2>
 
           <div className="pet">
-            <span role="img" aria-label="Ovo">🥚</span>
+            <Pet stage="egg" />
           </div>
 
           <h3>Nível 1</h3>

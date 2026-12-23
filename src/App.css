@@ -53,3 +53,36 @@ progress {
     grid-template-columns: 1fr;
   }
 }
+
+.pet {
+  display: grid;
+  place-items: center;
+}
+
+.pet-sprite {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: repeat(12, 1fr);
+  width: 180px;
+  max-width: 100%;
+  aspect-ratio: 1;
+  animation: floating 3s ease-in-out infinite;
+}
+
+@keyframes floating {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pet-sprite {
+    animation: none;
+  }
+}
